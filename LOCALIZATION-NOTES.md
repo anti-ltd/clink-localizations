@@ -159,3 +159,47 @@ wording needs editorial confirmation before production release.
 
 Local resource generation and validation do not publish downloadable packs or
 install a new app build. Typing dictionaries and autocorrection are separate.
+
+## Account inventory, gifts and notifications — 6 December 2026
+
+Added 40 private-account strings for the Inventory, Gifts, Received and
+Notifications pages and the account menu, across all 29 translated release
+locales. 22 reuse translations drafted earlier for the Gifts page; 18 are new
+(inventory, notifications, equip states and load errors) and follow the
+catalog's existing terms for gifts, pets, themes, sounds and backgrounds.
+ANTI and anti.ltd stay untranslated. Catalog, compiled packs and the app and
+extension runtime catalogs are in sync, and `make check-localization` passes.
+These are AI-drafted translations; native-speaker review of these entries is
+still required before release.
+
+## Redeem Clink Code and live event gifts — 7 December 2026
+
+Added 23 strings for the private account's Redeem Clink Code and Redeem Store
+Code rows, the code results and errors, and the live event calendar's
+collecting messages, across all 29 translated release locales. They reuse the
+catalog's terms for Redeem Code, Inventory, gifts and Collected; the Redeem
+Store Code name matches verbatim in the two sentences that point to it. ANTI,
+anti.ltd, App Store and Google Play stay untranslated. Catalog, compiled packs
+and the app and extension runtime catalogs are in sync, and
+`make check-localization` passes. These are AI-drafted translations;
+native-speaker review is still required before release.
+
+## Badges, Perks and the Home badge — 7 December 2026
+
+Added 21 strings for the private account's Badges and Perks pages, the Support
+→ Manage/Perks choice, ANTI badge sync and the "On Home" label, across all 29
+translated release locales. They reuse the catalog's terms for badge (Profile
+badge), Home and Accounts; the Accounts row name matches verbatim. ANTI and
+Clink stay untranslated; `%@` placeholders are kept. Several locales' existing
+"Home" translation reads as "house" or "homeward" (pl Dom, uk Додому, fi Kotiin,
+id Rumah, el Σπίτι); these strings follow it for consistency, and the release
+localization audit should decide whether to rename Home in every string. These
+are AI-drafted translations; native-speaker review is still required before
+release.
+
+## Account rework titles and Manage captions — 7 December 2026
+
+- Added "Inventory & Gifts", "Badges & Perks", "Support may ask for this. It can’t be used to sign in." and "Recovery key, account ID, sign out and delete." in all 29 translated release locales.
+- The two combined titles are built from the existing Inventory, Gifts, Badges and Perks terms. Latin, Cyrillic and Greek scripts keep "&"; ja, zh-Hans, zh-Hant and ko use the native conjunction.
+- The Manage subtitle prefixes the existing Recovery key term to the existing "Account ID, sign out and delete." sentence.
+- Audit: check that "&" reads naturally in titles for each locale, and that the Support caption matches the catalog's Support term.
