@@ -203,3 +203,22 @@ release.
 - The two combined titles are built from the existing Inventory, Gifts, Badges and Perks terms. Latin, Cyrillic and Greek scripts keep "&"; ja, zh-Hans, zh-Hant and ko use the native conjunction.
 - The Manage subtitle prefixes the existing Recovery key term to the existing "Account ID, sign out and delete." sentence.
 - Audit: check that "&" reads naturally in titles for each locale, and that the Support caption matches the catalog's Support term.
+
+## Support tickets and Direct chat — 8 December 2026
+
+Added 33 strings for the private account's Tickets and Direct chat rows and pages (ANTI's
+support desk), across all 29 translated release locales: the account rows, the
+ticket statuses (Open, Waiting on ANTI, Waiting on you, Solved, Closed), the New
+ticket form, the reply box, "Seen", "ANTI is typing…", photo attachments and the
+desk's errors. They reuse the catalog's terms for Support, Send, Reply, Sent,
+Notifications, Open and Closed. "Remove photo" already existed and is shared.
+Each locale uses its usual support-desk word for "ticket" rather than an
+event-ticket word: for example es/fr/de/it/pt/nl "ticket", ru «обращение»,
+pl «zgłoszenie», sv «ärende», ja お問い合わせ, zh-Hans 工单, ko 문의.
+ANTI and Clink stay untranslated. Some locales inflect ANTI: pt and el treat it
+as feminine ("a ANTI", "η ANTI"), tr uses ’ suffixes and et uses hyphenated ones.
+Catalog, compiled packs and the app and extension runtime catalogs are in sync.
+These are AI-drafted translations; native-speaker review is still required
+before release. Audit: check that the ticket status labels fit their chips in
+fr, it, es and pt, and that the note "filed under Clink on this device’s
+platform" reads naturally in each locale.
